@@ -21,7 +21,6 @@
 문자열을 작은 따옴표로 표시하면 에러가 발생할 수 있다. 
 
 * package org.open.javatutorials.numberstring;
- 
  public class CharacterString {
  	public static void main(String[] args) {
  		System.out.println('생');
