@@ -1,6 +1,6 @@
-### 생활코딩
+# 생활코딩
 ## 숫자와 문자
-# 숫자
+### 숫자
 
 package org.open.javatutorials.numberstring;
 
