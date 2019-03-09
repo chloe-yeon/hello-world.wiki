@@ -5,13 +5,12 @@
 ### 숫자
 
 * package org.open.javatutorials.numberstring;
-*
-* public class number {
-*	public static void main(String[] args){
-*		System.out.println(3+2);
-*		System.out.println(6/2);
-*			}
-* }
+ public class number {
+	public static void main(String[] args){
+		System.out.println(3+2);
+		System.out.println(6/2);
+			}
+ }
 
 
 
@@ -22,15 +21,12 @@
 문자열을 작은 따옴표로 표시하면 에러가 발생할 수 있다. 
 
 * package org.open.javatutorials.numberstring;
-* 
-* public class CharacterString {
-* 	public static void main(String[] args) {
-* 		System.out.println('생');
-*		System.out.println("생활코딩");
-* 		System.out.println('생';'활';'코';'딩');
-* 에러발생
-*
-*		System.out.println('생활코딩');
-* 에러발생
-*	}
+ 
+ public class CharacterString {
+ 	public static void main(String[] args) {
+ 		System.out.println('생');
+		System.out.println("생활코딩");
+ 		System.out.println('생';'활';'코';'딩'); 에러발생
+		System.out.println('생활코딩'); 에러발생
+	}
 
