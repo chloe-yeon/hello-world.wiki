@@ -29,3 +29,9 @@
 		System.out.println('생활코딩'); 에러발생
 	}
 
+문자열에 큰 따옴표("")를 넣기 위해선 문장이 시작하는 큰 따옴표 앞과 문장이 끝나는 큰 따옴표 뒤, 두 곳에 역 슬레쉬를 넣을 것.  
+* System.out.println("egoing said \"Welcome programing world\"");
+
+문자열 간 줄을 나누고 싶으면 \n\ 을 넣을 것 
+* System.out.println("egoing said \n\"Welcome programing world\"");
+
