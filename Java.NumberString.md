@@ -35,6 +35,6 @@
 
 
 
-문자열 간 줄을 나누고 싶으면 \n\ 을 넣을 것 
+문자열 간 줄을 나누고 싶으면 \n 을 넣을 것 
 * System.out.println("egoing said \n\"Welcome programing world\"");
-
+* System.out.println("HTML\nCSS\nJavaScript\n");
