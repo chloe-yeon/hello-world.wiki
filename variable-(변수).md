@@ -1,4 +1,4 @@
-### 변수 
+# 변수 
 ## 정수 
 		package java_study;
 		public class change_number {
@@ -24,3 +24,19 @@
 		}
 
 * int는 정수, double은 실수를 정의 
+
+
+## 문자 변수
+
+	package java_study;
+
+	public class change_number {
+		public static void main(String[] args) {
+			String a, b;
+			a = "coding";
+			b = "everybody";
+					System.out.println(a+b);
+							
+		
+		}
+	}
