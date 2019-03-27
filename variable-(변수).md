@@ -77,12 +77,15 @@
 ## 주석
 * 한 줄 주석은 // 
 * 여러 줄 주석은 /* 주석내용 */
+
 			/* 
 			 * 바보?
 			 * 바봉
 			 * ㅎㅎ
 			 */
+
 * JavaDoc 주석 /** 주석내용 */  → 주석의 내용을 문서로 만들어줌  
+
 			/** 
 			 * prints an integer and then terminate the line. This method behaves as 
 			 * though it invokes <code>{@link print(int)}</code> and then 
