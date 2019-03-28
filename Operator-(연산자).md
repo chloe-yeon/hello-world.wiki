@@ -12,6 +12,11 @@
 			System.out.println(result);
 		
 
+* 나누기 연산자 %의 예제 1. 
+
+		int a = 3; 
+		System.out.println(3%a) // a로 3을 나눈 나머지 값 a/3 의 나머지 
+
 
 * String No.string = "내용"; → String (문자)에 숫자를 부여할 수 있고, 그것을 더할 수 있음  
 
@@ -20,11 +25,3 @@
 			String Thirdstring = Firststring + Secondstring;
 			System.out.println(Thirdstring);
 		
-
-
-* 나누기 연산자 %의 예제 1. 
-
-		int a = 3; 
-		System.out.println(3%a) // a로 3을 나눈 나머지 값 a/3 의 나머지 
-
-
