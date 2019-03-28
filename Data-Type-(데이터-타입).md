@@ -3,9 +3,9 @@
 * int 
 * long
 
-	package java_study;
+		package java_study;
 	
-	public class Data {
+		public class Data {
 	
 		public static void main(String[] args) {
 			System.out.println("hello");
